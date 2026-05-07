@@ -1,0 +1,47 @@
+[
+  {
+    "_id": "mosrvhrtjbn3mwax6",
+    "name": "Admin",
+    "email": "admin@healthcare.com",
+    "password": "$2a$10$o0aZKtQIl7bsHxCFpHGBkOnHiGxdTug45RZ6L195fyPY7hs0rf4.i",
+    "role": "admin",
+    "phone": "",
+    "createdAt": "2026-05-05T15:17:38.105Z"
+  },
+  {
+    "_id": "mosxqq3l5tuyci2dt",
+    "name": "vishwa",
+    "email": "vishwavi425@gmail.com",
+    "password": "$2a$10$WO1qWQLCbhwcBgm9I/mPk.El9AHhbwyDrQdVDTrxwhH7Fs7pyBgz.",
+    "role": "patient",
+    "phone": "7204481141",
+    "createdAt": "2026-05-05T18:01:53.324Z"
+  },
+  {
+    "_id": "mosyac5c48vvvz6um",
+    "name": "Muttanna",
+    "email": "Muttanna@123",
+    "password": "$2a$10$U.iTXiNAKHq4WwAqt247ie9R1crN0X0zCHeAPPqcGYNxCMV23NBfa",
+    "role": "doctor",
+    "phone": "6366079166",
+    "createdAt": "2026-05-05T18:17:08.352Z"
+  },
+  {
+    "_id": "mov9hpycnpn6w9gss",
+    "name": "Likith",
+    "email": "likith@123",
+    "password": "$2a$10$xQc/ttUnXHiTLUAUj4bjuOCNy/abIY9SZi4pUGLDfkiYpLCjf4zu2",
+    "role": "patient",
+    "phone": "3456789098",
+    "createdAt": "2026-05-07T09:06:20.964Z"
+  },
+  {
+    "_id": "mov9lkduwulqc75tn",
+    "name": "siddu",
+    "email": "siddu@123",
+    "password": "$2a$10$D49.N.U4v7umjagPf42.5eZC46avPzHZIjkhrFZrpwlEeJOHTaXM2",
+    "role": "patient",
+    "phone": "1234567890",
+    "createdAt": "2026-05-07T09:09:20.370Z"
+  }
+]
